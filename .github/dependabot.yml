@@ -29,3 +29,9 @@ updates:
     commit-message:
       prefix: "ci"
       include: "scope"
+    # One PR for all actions: separate ones edit the same workflow files, and
+    # GitHub cancels auto-merge on those left behind after the first merges.
+    groups:
+      github-actions:
+        patterns:
+          - "*"
